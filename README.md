@@ -24,6 +24,10 @@ Special thanks are due to Paulina Kerechu Núñez Romero for allowing us to use 
 
 
 # Changelog
+* 2026-12-14
+  * Replaced dep:mod on particles with the specific relations they had before v2.5 (advmod, amod, clf, discourse, fixed, flat, advcl); question particles formerly discourse:q are now discourse
+  * Reattached the quantifiers in sentences 59 and 95 as det of the noun
+
 * 2026-11-21 v2.20
   * Moved bare interlinear glosses in MISC to the MGloss attribute
 

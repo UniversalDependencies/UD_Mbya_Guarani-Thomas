@@ -22,7 +22,7 @@
 # text_en = So we came.
 1	Ha	ha	CCONJ	coordconn	_	4	cc	_	MGloss=and
 2	ore	ore	PRON	pro	Clusivity=Ex|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	MGloss=1.PL.EXCL
-3	te	te	PART	intprt	_	2	amod	_	MGloss=really
+3	te	te	PART	intprt	_	2	advmod	_	MGloss=really
 4	roju	ju	VERB	vi:a	Clusivity[subj]=Ex|Mood=Ind|Person[subj]=1|Subcat=Intr|VerbForm=Fin	0	root	_	MGloss=A1.PL.EXCL-come
 5	.	.	PUNCT	punct	_	4	punct	_	_
 
@@ -406,7 +406,7 @@
 10	va'ekue	va'e	SCONJ	rel	_	9	mark	_	MGloss=REL-PAST
 11	,	,	PUNCT	punct	_	12	punct	_	_
 12	tembi'u	embi'u	NOUN	n	_	9	dislocated	_	MGloss=NPOSSD-NMLZ-ingest
-13	mi	mi	PART	intprt	_	12	amod	_	MGloss=DIM
+13	mi	mi	PART	intprt	_	12	advmod	_	MGloss=DIM
 14	,	,	PUNCT	punct	_	15	punct	_	_
 15	cho'o	cho'o	NOUN	n	_	9	dislocated	_	MGloss=meat
 16	.	.	PUNCT	punct	_	15	punct	_	_
@@ -416,7 +416,7 @@
 # text_en = Those days, we didn't even eat beef.
 1	Upe	upe	PRON	dem	PronType=Dem	7	obl	_	MGloss=DEM
 2	ronguare	ronguare	SCONJ	nmlzer	_	1	mark	_	MGloss=NMLZ.PAST
-3	ni	ni	PART	focprt	_	5	amod	_	MGloss=not.even
+3	ni	ni	PART	focprt	_	5	advmod	_	MGloss=not.even
 4	vaka	vaka	NOUN	n	_	5	nmod	_	MGloss=cow
 5	ro'o	o'o	NOUN	n	_	7	obj	_	MGloss=R-meat
 6	ore	ore	PRON	pro	Clusivity=Ex|Number=Plur|Person=1|PronType=Prs	7	nsubj	_	MGloss=1.PL.EXCL
@@ -483,7 +483,7 @@
 # text_en = And I work like this too, with you [white people], and now you came here to do this work too.
 1	Ha'e	ha'e	CCONJ	coordconn	_	4	cc	_	MGloss=and
 2	chee	chee	PRON	pro	Number=Sing|Person=1|PronType=Prs	4	nsubj	_	MGloss=1.SG
-3	ave	ave	PART	focprt	_	2	amod	_	MGloss=also
+3	ave	ave	PART	focprt	_	2	advmod	_	MGloss=also
 4	amba'apo	mba'apo	VERB	vi:a	Mood=Ind|Person[subj]=1|Subcat=Intr|VerbForm=Fin	0	root	_	MGloss=A1.SG-work
 5	upecha	upecha	ADV	dem	_	4	advmod	_	MGloss=like.this
 6	,	,	PUNCT	punct	_	7	punct	_	_
@@ -560,7 +560,7 @@
 5	kuery	kuery	PART	quantprt	_	4	clf	_	MGloss=COL
 6	ñevanga	ñevanga	NOUN	n	_	7	nmod	_	MGloss=play
 7	reko	eko	NOUN	n	_	9	obl	_	MGloss=R-way.of.life
-8	mi	mi	PART	intprt	_	7	amod	_	MGloss=DIM
+8	mi	mi	PART	intprt	_	7	advmod	_	MGloss=DIM
 9	amoñemonã	moñemonã	VERB	vt	Mood=Ind|Person[subj]=1|Subcat=Tran|VerbForm=Fin	0	root	_	MGloss=A1.SG-raise
 10	eravy-ravy'i	eroa	VERB	vs	Mood=Ind|VerbForm=Ser	9	compound:svc	_	MGloss=COM-go-V2-REDUP
 11	ri	ri	PART	discprt	_	9	advmod	_	MGloss=DM
@@ -596,7 +596,7 @@
 # text_en = We do this work, now, in order to leave something to my grandchildren who were born recently, after I am gone.
 1	Jajapo	apo	VERB	vt	Clusivity[subj]=In|Mood=Ind|Person[subj]=1|Subcat=Tran|VerbForm=Fin	0	root	_	MGloss=A1.PL.INCL-B3-do
 2	tembiapo	embiapo	NOUN	n	_	1	obj	_	MGloss=NPOSSD-NMLZ-do
-3	mi	mi	PART	intprt	_	2	amod	_	MGloss=DIM
+3	mi	mi	PART	intprt	_	2	advmod	_	MGloss=DIM
 4	,	,	PUNCT	punct	_	5	punct	_	_
 5	agã	agã	ADV	dem	_	1	advcl	_	MGloss=today
 6	guarã	gua	SCONJ	nmlzer	_	5	mark	_	MGloss=NMLZ-FUT
@@ -623,7 +623,7 @@
 # text = Oreayvu ete'i ore roñembo'e mi , roporaei , ore ñembo'ete'i oikuaa aguã , oreayvu ete'i , orerembi'u ete'i ho'u aguã , ho'u kuaa'i ju aguã .
 # text_en = In order to teach them our true language, our true songs, for them to know our true language, our true food, for them to know how to eat.
 1	Oreayvu	ayvu	NOUN	n	Clusivity[psor]=Ex|Number[psor]=Plur	4	obj	_	MGloss=B1.PL.EXCL-speech
-2	ete'i	ete	PART	intprt	_	1	amod	_	MGloss=really-=DIM
+2	ete'i	ete	PART	intprt	_	1	advmod	_	MGloss=really-=DIM
 3	ore	ore	PRON	pro	Clusivity=Ex|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	MGloss=1.PL.EXCL
 4	roñembo'e	ñembo'e	VERB	vi:a	Clusivity[subj]=Ex|Mood=Ind|Person[subj]=1|Subcat=Intr|VerbForm=Fin	0	root	_	MGloss=A1.PL.EXCL-learn
 5	mi	mi	PART	intprt	_	4	advmod	_	MGloss=DIM
@@ -636,10 +636,10 @@
 12	aguã	aguã	SCONJ	subordconn	_	11	mark	_	MGloss=PURP
 13	,	,	PUNCT	punct	_	14	punct	_	_
 14	oreayvu	ayvu	NOUN	n	Clusivity[psor]=Ex|Number[psor]=Plur	11	dislocated	_	MGloss=B1.PL.EXCL-speech
-15	ete'i	ete	PART	intprt	_	14	amod	_	MGloss=really-=DIM
+15	ete'i	ete	PART	intprt	_	14	advmod	_	MGloss=really-=DIM
 16	,	,	PUNCT	punct	_	19	punct	_	_
 17	orerembi'u	embi'u	NOUN	n	Clusivity[psor]=Ex|Number[psor]=Plur	19	obj	_	MGloss=B1.PL.EXCL-R-NMLZ-ingest
-18	ete'i	ete	PART	intprt	_	17	amod	_	MGloss=really-=DIM
+18	ete'i	ete	PART	intprt	_	17	advmod	_	MGloss=really-=DIM
 19	ho'u	'u	VERB	vt	Mood=Ind|Person[subj]=3|Subcat=Tran|VerbForm=Fin	4	advcl	_	MGloss=A3-ingest
 20	aguã	aguã	SCONJ	subordconn	_	19	mark	_	MGloss=PURP
 21	,	,	PUNCT	punct	_	22	punct	_	_
@@ -669,7 +669,7 @@
 1	Ore	ore	PRON	pro	Clusivity=Ex|Number=Plur|Person=1|PronType=Prs	2	reparandum	_	MGloss=1.PL.EXCL
 2	ore	ore	PRON	pro	Clusivity=Ex|Number=Plur|Person=1|PronType=Prs	10	nsubj	_	MGloss=1.PL.EXCL
 3	kuery	kuery	PART	quantprt	_	2	clf	_	MGloss=COL
-4	ko	ko	PART	illocprt	_	2	amod	_	MGloss=EPIS
+4	ko	ko	PART	illocprt	_	2	advmod	_	MGloss=EPIS
 5	peicha	upeicha	ADV	dem	_	7	advmod	_	MGloss=like.this
 6	ñemongeta	ñemongeta	NOUN	n	_	7	obj	_	MGloss=discourse
 7	rojapo	apo	VERB	vt	Clusivity[subj]=Ex|Mood=Ind|Person[subj]=1|Subcat=Tran|VerbForm=Fin	10	advcl	_	MGloss=A1.PL.EXCL-B3-do
@@ -697,7 +697,7 @@
 2	ko'ava	ko'ava	PRON	dem	PronType=Dem	4	nsubj	_	MGloss=DEM
 3	ndaa'ei	nda'ei	VERB	vt	Mood=Ind|Polarity=Neg|Subcat=Tran|VerbForm=Inf	0	root	_	MGloss=NEG.be
 4	tembiapo	embiapo	NOUN	n	_	3	obj	_	MGloss=NPOSSD-NMLZ-do
-5	rei	rei	PART	intprt	_	4	amod	_	MGloss=just.any
+5	rei	rei	PART	intprt	_	4	advmod	_	MGloss=just.any
 6	.	.	PUNCT	punct	_	4	punct	_	_
 
 # sent_id = 48
@@ -872,7 +872,7 @@
 50	pe	pe	DET	dem	PronType=Dem	52	det	_	MGloss=DEM
 51	guete	ete	NOUN	n	_	52	nmod	_	MGloss=3.REFL-body
 52	rekoachy	ekoachy	NOUN	n	_	47	obj	_	MGloss=R-way.of.life-pain
-53	mi	mi	PART	intprt	_	52	amod	_	MGloss=DIM
+53	mi	mi	PART	intprt	_	52	advmod	_	MGloss=DIM
 54	.	.	PUNCT	punct	_	47	punct	_	_
 
 # sent_id = 56
@@ -1024,7 +1024,7 @@
 # text = Upea ko ñandejara Tupã oeja yvy py , yvy rekoachy py , yvyra re oeja omoiny , ja'u va'erã .
 # text_en = These things, our lord Tupã left them on this imperfect earth, in our trees, for us to eat.
 1	Upea	upea	PRON	dem	PronType=Dem	5	obj	_	MGloss=DEM
-2	ko	ko	PART	illocprt	_	1	amod	_	MGloss=EPIS
+2	ko	ko	PART	illocprt	_	1	advmod	_	MGloss=EPIS
 3	ñandejara	jara	NOUN	n	Clusivity[psor]=In|Number[psor]=Plur	5	nsubj	_	MGloss=B1.PL.INCL-lord
 4	Tupã	Tupã	PROPN	nprop	_	3	appos	_	MGloss=Tupã
 5	oeja	eja	VERB	vt	Mood=Ind|Person[subj]=3|Subcat=Tran|VerbForm=Fin	0	root	_	MGloss=A3-leave
@@ -1054,7 +1054,7 @@
 5	,	,	PUNCT	punct	_	6	punct	_	_
 6	avachi	avachi	NOUN	n	_	4	conj	_	MGloss=corn
 7	ha'e	ha'e	CCONJ	coordconn	_	6	cc	_	MGloss=and
-8	avi	avi	PART	focprt	_	6	amod	_	MGloss=also
+8	avi	avi	PART	focprt	_	6	advmod	_	MGloss=also
 9	.	.	PUNCT	punct	_	6	punct	_	_
 
 # sent_id = 65
@@ -1136,10 +1136,10 @@
 3	,	,	PUNCT	punct	_	4	punct	_	_
 4	ko'agã	ko'agã	ADV	dem	_	10	advmod	_	MGloss=now
 5	jurua	jurua	NOUN	n	_	8	reparandum	_	MGloss=non.indigenous
-6	ete	ete	PART	intprt	_	5	amod	_	MGloss=really
+6	ete	ete	PART	intprt	_	5	advmod	_	MGloss=really
 7	,	,	PUNCT	punct	_	8	punct	_	_
 8	jurua	jurua	NOUN	n	_	10	obj	_	MGloss=non.indigenous
-9	ete	ete	PART	intprt	_	8	amod	_	MGloss=really
+9	ete	ete	PART	intprt	_	8	advmod	_	MGloss=really
 10	jaecha	echa	VERB	vt	Clusivity[subj]=In|Mood=Ind|Person[subj]=1|Subcat=Tran|VerbForm=Fin	0	root	_	MGloss=A1.PL.INCL-see
 11	pokã-pokã	pokã	ADV	tempquant	_	10	advmod	_	MGloss=rarely-REDUP
 12	,	,	PUNCT	punct	_	16	punct	_	_
@@ -1260,7 +1260,7 @@
 4	ko	ko	PART	illocprt	_	1	advmod	_	MGloss=EPIS
 5	ore	ore	PRON	pro	Clusivity=Ex|Number=Plur|Person=1|PronType=Prs	8	nsubj	_	MGloss=1.PL.EXCL
 6	ñemongeta	ñemongeta	NOUN	n	_	8	obj	_	MGloss=discourse
-7	mi	mi	PART	intprt	_	6	amod	_	MGloss=DIM
+7	mi	mi	PART	intprt	_	6	advmod	_	MGloss=DIM
 8	rojapo	apo	VERB	vt	Clusivity[subj]=Ex|Mood=Ind|Person[subj]=1|Subcat=Tran|VerbForm=Fin	12	advcl	_	MGloss=A1.PL.EXCL-B3-do
 9	ramo	ramo	SCONJ	subordconn	_	8	mark	_	MGloss=when
 10	,	,	PUNCT	punct	_	12	punct	_	_
@@ -1287,7 +1287,7 @@
 1	Mokoĩ	mokoĩ	NUM	num	NumType=Card	3	nummod	_	MGloss=two
 2	ñevanga	ñevanga	NOUN	n	_	3	nmod	_	MGloss=play
 3	reko	eko	NOUN	n	_	6	obj	_	MGloss=R-way.of.life
-4	ma	ma	PART	discprt	_	3	amod	_	MGloss=BDY
+4	ma	ma	PART	discprt	_	3	advmod	_	MGloss=BDY
 5	aỹ	aỹ	ADV	dem	_	6	advmod	_	MGloss=now
 6	jareko	riko	VERB	vt	Clusivity[subj]=In|Mood=Ind|Person[subj]=1|Subcat=Tran|VerbForm=Fin	0	root	_	MGloss=A1.PL.INCL-COM-be
 7	ha'e	ha'e	VERB	vt	Mood=Ind|Subcat=Tran|VerbForm=Inf	6	parataxis	_	MGloss=say
@@ -1348,7 +1348,7 @@
 25	,	,	PUNCT	punct	_	23	punct	_	_
 26	chee	chee	PRON	pro	Number=Sing|Person=1|PronType=Prs	27	nmod	_	MGloss=1.SG
 27	cherembiapokue	embiapo	NOUN	n	Number[psor]=Sing	30	obj	_	MGloss=B1.SG-R-NMLZ-do-PAST
-28	mi	mi	PART	intprt	_	27	amod	_	MGloss=DIM
+28	mi	mi	PART	intprt	_	27	advmod	_	MGloss=DIM
 29	pono	pono	SCONJ	coordconn	_	30	mark	_	MGloss=not.to
 30	pemokañy	mokañy	VERB	vt	Mood=Ind|Person[subj]=2|Subcat=Tran|VerbForm=Fin	9	advcl	_	MGloss=A2.PL-CAUS-get.lost
 31	.	.	PUNCT	punct	_	30	punct	_	_
@@ -1415,7 +1415,7 @@
 7	ha'e	ha'e	CCONJ	coordconn	_	8	cc	_	MGloss=and
 8	ava'i	ava	NOUN	n	_	1	conj	_	MGloss=man-=DIM
 9	va'e	va'e	SCONJ	rel	_	8	mark	_	MGloss=REL
-10	ave	ave	PART	focprt	_	8	amod	_	MGloss=also
+10	ave	ave	PART	focprt	_	8	advmod	_	MGloss=also
 11	nda'u	nda'u	PART	qprt	_	8	discourse	_	MGloss=Q
 12	?	?	PUNCT	punct	_	8	punct	_	_
 
@@ -1455,7 +1455,7 @@
 # text = Chee ko , mbyky'i ete'i cheayvu ju ta .
 # text_en = I am going to talk a bit more.
 1	Chee	chee	PRON	pro	Number=Sing|Person=1|PronType=Prs	6	nsubj	_	MGloss=1.SG
-2	ko	ko	PART	illocprt	_	1	amod	_	MGloss=EPIS
+2	ko	ko	PART	illocprt	_	1	advmod	_	MGloss=EPIS
 3	,	,	PUNCT	punct	_	1	punct	_	_
 4	mbyky'i	mbyky	ADV	quant	_	6	advmod	_	MGloss=a.little-=DIM
 5	ete'i	ete	PART	intprt	_	4	advmod	_	MGloss=really-=DIM
@@ -1470,7 +1470,7 @@
 1	Ha'e	ha'e	CCONJ	coordconn	_	5	cc	_	MGloss=and
 2	,	,	PUNCT	punct	_	1	punct	_	_
 3	ore	ore	PRON	pro	Clusivity=Ex|Number=Plur|Person=1|PronType=Prs	5	nsubj	_	MGloss=1.PL.EXCL
-4	ko	ko	PART	illocprt	_	3	amod	_	MGloss=EPIS
+4	ko	ko	PART	illocprt	_	3	advmod	_	MGloss=EPIS
 5	roguapy	guapy	VERB	vi:a	Clusivity[subj]=Ex|Mood=Ind|Person[subj]=1|Subcat=Intr|VerbForm=Fin	0	root	_	MGloss=A1.PL.EXCL-sit
 6	rojapo	apo	VERB	vt	Clusivity[subj]=Ex|Mood=Ind|Person[subj]=1|Subcat=Tran|VerbForm=Fin	5	compound:svc	_	MGloss=A1.PL.EXCL-B3-do
 7	ñemongeta	ñemongeta	NOUN	n	_	6	obj	_	MGloss=discourse
@@ -1497,7 +1497,7 @@
 8	,	,	PUNCT	punct	_	2	punct	_	_
 9	ñaneñe'ẽ	ñe'ẽ	NOUN	n	Clusivity[psor]=In|Number[psor]=Plur	10	nmod	_	MGloss=B1.PL.INCL-speach
 10	rekoachy	ekoachy	NOUN	n	_	13	obj	_	MGloss=R-way.of.life-pain
-11	mi	mi	PART	intprt	_	10	amod	_	MGloss=DIM
+11	mi	mi	PART	intprt	_	10	advmod	_	MGloss=DIM
 12	pecha	upecha	ADV	dem	_	13	advmod	_	MGloss=like.this
 13	amoñendu	moñeendu	VERB	vt	Mood=Ind|Person[subj]=1|Subcat=Tran|VerbForm=Fin	2	acl	_	MGloss=A1.SG-CAUS-REFL-hear
 14	va	va	SCONJ	rel	_	13	mark	_	MGloss=REL
@@ -1529,8 +1529,8 @@
 5	ra'e	ra'e	PART	illocprt	_	4	advmod	_	MGloss=MIR
 6	,	,	PUNCT	punct	_	7	punct	_	_
 7	añete'i	añete	NOUN	n	_	4	discourse	_	MGloss=truth-=DIM
-8	po	po	PART	illocprt	_	7	amod	_	MGloss=EPIS
-9	ra'e	ra'e	PART	illocprt	_	7	amod	_	MGloss=MIR
+8	po	po	PART	illocprt	_	7	advmod	_	MGloss=EPIS
+9	ra'e	ra'e	PART	illocprt	_	7	advmod	_	MGloss=MIR
 10	ñande	ñande	PRON	pro	Clusivity=In|Number=Plur|Person=1|PronType=Prs	12	reparandum	_	MGloss=1.PL.INCL
 11	,	,	PUNCT	punct	_	12	punct	_	_
 12	ñandevy	ñandevy	PRON	pro	Clusivity=In|Number=Plur|Person=1|PronType=Prs	14	obl	_	MGloss=1.PL.INCL-DAT
@@ -1571,7 +1571,7 @@
 25	ojopy	jopy	VERB	vt	Mood=Ind|Person[subj]=3|Subcat=Tran|VerbForm=Fin	21	ccomp	_	MGloss=A3-take
 26	avi	avi	PART	focprt	_	25	advcl	_	MGloss=also
 27	ñanerembiapo	embiapo	NOUN	n	Clusivity[psor]=In|Number[psor]=Plur	25	obj	_	MGloss=B1.PL.INCL-R-NMLZ-do
-28	mi	mi	PART	intprt	_	27	amod	_	MGloss=DIM
+28	mi	mi	PART	intprt	_	27	advmod	_	MGloss=DIM
 29	oiko	iko	VERB	vi:a	Mood=Ind|Person[subj]=3|Subcat=Intr|VerbForm=Fin	25	conj	_	MGloss=A3-live
 30	ja'e	ja'e	VERB	vt	Mood=Ind|Subcat=Tran|VerbForm=Inf	29	advcl	_	MGloss=say
 31	ague'i	a	SCONJ	nmlzer	_	30	mark	_	MGloss=NMLZ-PAST-=DIM
@@ -1599,7 +1599,7 @@
 # text = Ñande ko kova'e re ñaikotevẽ .
 # text_en = We need this.
 1	Ñande	ñande	PRON	pro	Clusivity=In|Number=Plur|Person=1|PronType=Prs	5	nsubj	_	MGloss=1.PL.INCL
-2	ko	ko	PART	illocprt	_	1	amod	_	MGloss=EPIS
+2	ko	ko	PART	illocprt	_	1	advmod	_	MGloss=EPIS
 3	kova'e	kova'e	PRON	dem	PronType=Dem	5	obl	_	MGloss=DEM-REL
 4	re	e	ADP	post	_	3	case	_	MGloss=R-ABL
 5	ñaikotevẽ	kotevẽ	VERB	vt	Clusivity[subj]=In|Mood=Ind|Person[subj]=1|Subcat=Tran|VerbForm=Fin	0	root	_	MGloss=A1.PL.INCL-B3-need
@@ -1649,7 +1649,7 @@
 2	Tupã	Tupã	PROPN	nprop	_	1	appos	_	MGloss=Tupã
 3	,	,	PUNCT	punct	_	1	punct	_	_
 4	ñanerembiapo	embiapo	NOUN	n	Clusivity[psor]=In|Number[psor]=Plur	6	obj	_	MGloss=B1.PL.INCL-R-NMLZ-do
-5	mi	mi	PART	intprt	_	4	amod	_	MGloss=DIM
+5	mi	mi	PART	intprt	_	4	advmod	_	MGloss=DIM
 6	tojapouka	apouka	VERB	vd	Mood=Des|Person[subj]=3|Subcat=Ditr|VerbForm=Fin	0	root	_	MGloss=OPT-A3-B3-do-CAUS
 7	rekovy	riko	VERB	vs	Mood=Ind|VerbForm=Ser	6	compound:svc	_	MGloss=COM-live-V2
 8	!	!	PUNCT	punct	_	6	punct	_	_
@@ -1659,7 +1659,7 @@
 # text_en = Even though there are white people, even though we speak with white people, let our work be beautiful, for us, for you, for the children who were just born.
 1	Jurua	jurua	NOUN	n	_	4	nsubj	_	MGloss=non.indigenous
 2	kuery	kuery	PART	quantprt	_	1	clf	_	MGloss=COL
-3	rei'i	rei	PART	intprt	_	1	amod	_	MGloss=INT-=DIM
+3	rei'i	rei	PART	intprt	_	1	advmod	_	MGloss=INT-=DIM
 4	ikuai	kuai	VERB	inact	Mood=Ind|Person[subj]=3|Subcat=Intr|VerbForm=Fin	17	advcl	_	MGloss=B3-be.PL
 5	rã	rã	SCONJ	subordconn	_	4	mark	_	MGloss=ADVLZER
 6	jepe	jepe	PART	vpos	_	4	advmod	_	MGloss=CONC
